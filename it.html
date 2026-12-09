@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>IT Department</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>Company Intranet Portal</h1>
+    <div>
+      Select Group: 
+      <select id="groupSelect">
+        <option value="Employees">Employees</option>
+        <option value="HR Team">HR Team</option>
+        <option value="IT Team">IT Team</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="hr.html">HR</a>
+    <a href="it.html">IT</a>
+    <a href="finance.html">Finance</a>
+  </div>
+
+  <div class="container">
+    <h2>IT Helpdesk</h2>
+    <button id="itBtn" class="btn">+ Manage IT Alerts (IT Team Only)</button>
+    <ul>
+      <li><b>Password Reset:</b> Change password every 90 days.</li>
+      <li><b>VPN Access:</b> Contact IT desk for remote setup.</li>
+      <li><b>IT Email:</b> itsupport@company.com</li>
+    </ul>
+  </div>
+<script src="http://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

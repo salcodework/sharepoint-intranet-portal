@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Company Intranet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>Company Intranet Portal</h1>
+    <div>
+      Select Group: 
+      <select id="groupSelect">
+        <option value="Employees">Employees</option>
+        <option value="HR Team">HR Team</option>
+        <option value="IT Team">IT Team</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="hr.html">HR</a>
+    <a href="it.html">IT</a>
+    <a href="finance.html">Finance</a>
+  </div>
+
+  <div class="container">
+    <h2>Company Announcements</h2>
+    <button id="addBtn" class="btn">+ Add Announcement (Admin Only)</button>
+    <ul id="announcementList"></ul>
+  </div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
+
